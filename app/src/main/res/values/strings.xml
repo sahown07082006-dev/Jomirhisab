@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">জমির হিসাব</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_cards">কার্ড</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <!-- Tool titles -->
+    <string name="tool_converter">রূপান্তর</string>
+    <string name="tool_area">ক্ষেত্রফল</string>
+    <string name="tool_share">ভাগাভাগি</string>
+    <string name="tool_price">দাম</string>
+    <string name="tool_length">দৈর্ঘ্য</string>
+    <string name="tool_scale">স্কেল ম্যাপ</string>
+
+    <!-- Home -->
+    <string name="home_recent">সাম্প্রতিক</string>
+
+    <!-- Common -->
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_clear">মুছুন</string>
+    <string name="cd_copy">কপি করুন</string>
+    <string name="cd_unit_picker">একক বাছাই</string>
+    <string name="approx_note">আনুমানিক হিসাব। দলিল ও সার্ভেয়ারের মাপ মিলিয়ে নিন।</string>
+    <string name="action_save">সেভ</string>
+    <string name="action_add_to_card">কার্ডে যোগ</string>
+    <string name="history_saved">হিসাব সেভ হয়েছে</string>
+    <string name="copied_label">কপি হয়েছে</string>
+    <string name="error_invalid_number">সঠিক সংখ্যা লিখুন</string>
+    <string name="placeholder_coming_soon">শীঘ্রই আসছে</string>
+
+    <!-- Converter -->
+    <string name="converter_input_label">পরিমাণ</string>
+    <string name="converter_unit_label">একক</string>
+    <string name="converter_select_profile">প্রোফাইল বাছাই করুন</string>
+
+    <!-- Area -->
+    <string name="shape_rectangle">আয়তক্ষেত্র</string>
+    <string name="shape_triangle_bh">ত্রিভুজ</string>
+    <string name="shape_triangle_3_sides">ত্রিভুজ (তিন বাহু)</string>
+    <string name="shape_trapezoid">ট্র্যাপিজিয়াম</string>
+    <string name="shape_quadrilateral">চতুর্ভুজ</string>
+    <string name="shape_circle">বৃত্ত</string>
+    <string name="area_length_unit_label">মাপের একক</string>
+    <string name="area_field_length">দৈর্ঘ্য</string>
+    <string name="area_field_width">প্রস্থ</string>
+    <string name="area_field_base">ভূমি</string>
+    <string name="area_field_height">উচ্চতা</string>
+    <string name="area_field_side_a">প্রথম বাহু</string>
+    <string name="area_field_side_b">দ্বিতীয় বাহু</string>
+    <string name="area_field_side_c">তৃতীয় বাহু</string>
+    <string name="area_field_parallel_a">প্রথম সমান্তরাল বাহু</string>
+    <string name="area_field_parallel_b">দ্বিতীয় সমান্তরাল বাহু</string>
+    <string name="area_field_side_1">বাহু ১ (ক)</string>
+    <string name="area_field_side_2">বাহু ২ (খ)</string>
+    <string name="area_field_side_3">বাহু ৩ (গ)</string>
+    <string name="area_field_side_4">বাহু ৪ (ঘ)</string>
+    <string name="area_has_diagonal">কর্ণ আছে</string>
+    <string name="area_field_diagonal">কর্ণ</string>
+    <string name="area_field_radius">ব্যাসার্ধ</string>
+    <string name="area_total_sqft_label">মোট ক্ষেত্রফল</string>
+    <string name="area_sketch_title">জমির নকশা</string>
+    <string name="unit_sqft_label">বর্গফুট</string>
+    <string name="area_approx_quad_note">আনুমানিক — কর্ণ দিলে নির্ভুল হবে</string>
+    <string name="error_invalid_positive_number">০-এর চেয়ে বড় সঠিক সংখ্যা লিখুন</string>
+    <string name="error_invalid_triangle">ত্রিভুজের যেকোনো দুই বাহুর যোগফল তৃতীয় বাহুর চেয়ে বড় হতে হবে</string>
+
+    <!-- Share -->
+    <string name="share_total_land">মোট জমি</string>
+    <string name="share_mode_equal">সমান</string>
+    <string name="share_mode_ratio">অনুপাত</string>
+    <string name="share_mode_fraction">ভগ্নাংশ</string>
+    <string name="share_heir_default">অংশীদার %1$s</string>
+    <string name="share_heir_name_label">নাম (ঐচ্ছিক)</string>
+    <string name="share_field_ratio">অনুপাত</string>
+    <string name="share_field_numerator">লব</string>
+    <string name="share_field_denominator">হর</string>
+    <string name="share_add_heir">অংশীদার যোগ করুন</string>
+    <string name="share_cd_remove_heir">অংশীদার সরান</string>
+    <string name="share_result_label">প্রাপ্য অংশ</string>
+    <string name="share_total_allocated">মোট অংশ</string>
+    <string name="share_remaining">বাকি</string>
+    <string name="share_error_fraction_sum">ভগ্নাংশগুলোর যোগফল ১-এর বেশি হতে পারবে না</string>
+    <string name="share_error_non_negative">০ বা তার বেশি সংখ্যা লিখুন</string>
+
+    <!-- Price -->
+    <string name="price_mode_total">মোট দাম বের করুন</string>
+    <string name="price_mode_unit">প্রতি এককে দাম বের করুন</string>
+    <string name="price_area_label">জমির পরিমাণ</string>
+    <string name="price_area_unit_label">জমির একক</string>
+    <string name="price_per_unit_label">প্রতি এককে দাম</string>
+    <string name="price_total_input_label">মোট দাম</string>
+    <string name="price_unit_label">কোন এককের দাম</string>
+    <string name="price_target_unit_label">কোন এককে দাম বের করবেন</string>
+    <string name="price_result_total">মোট দাম</string>
+    <string name="price_result_per_unit">প্রতি %1$s দাম</string>
+
+    <!-- Scale map -->
+    <string name="scale_mode_ratio">অনুপাত (১ : N)</string>
+    <string name="scale_mode_inch_feet">১ ইঞ্চি = X ফুট</string>
+    <string name="scale_ratio_input_label">স্কেল মান (N)</string>
+    <string name="scale_inch_feet_input_label">১ ইঞ্চি সমান (X ফুট)</string>
+    <string name="scale_unit_feet">ফুট</string>
+    <string name="scale_length_section">দৈর্ঘ্য রূপান্তর</string>
+    <string name="scale_dir_map_to_real">ম্যাপ → আসল</string>
+    <string name="scale_dir_real_to_map">আসল → ম্যাপ</string>
+    <string name="scale_map_measure_label">ম্যাপের মাপ</string>
+    <string name="scale_real_measure_label">আসল মাপ</string>
+    <string name="scale_area_section">ক্ষেত্রফল রূপান্তর</string>
+    <string name="scale_area_square_reminder">মনে রাখবেন: ক্ষেত্রফল স্কেলের বর্গ (N²) হারে বাড়ে।</string>
+    <string name="scale_map_area_label">ম্যাপের ক্ষেত্রফল</string>
+    <string name="scale_ratio_value">১ : %1$s</string>
+
+    <!-- Cards -->
+    <string name="cards_new_fab">নতুন কার্ড</string>
+    <string name="cards_search_hint">নাম, মৌজা, দাগ বা খতিয়ান খুঁজুন</string>
+    <string name="cards_empty_title">কোনো জমির কার্ড নেই</string>
+    <string name="cards_empty_subtitle">নতুন কার্ড যোগ করতে নিচের বোতামে চাপুন</string>
+    <string name="cards_search_empty_title">কিছু পাওয়া যায়নি</string>
+    <string name="cards_search_empty_subtitle">অন্য শব্দ দিয়ে খুঁজে দেখুন</string>
+    <string name="card_new_title">নতুন জমির কার্ড</string>
+    <string name="card_edit_title">কার্ড সম্পাদনা</string>
+    <string name="card_field_title">জমির নাম (আবশ্যক)</string>
+    <string name="card_error_title_required">জমির নাম লিখুন</string>
+    <string name="card_field_mouza">মৌজা</string>
+    <string name="card_field_dag">দাগ নম্বর</string>
+    <string name="card_field_khatian">খতিয়ান নম্বর</string>
+    <string name="card_field_area">জমির পরিমাণ</string>
+    <string name="card_field_note">নোট</string>
+    <string name="card_photos_label">ছবি (সর্বোচ্চ ৫টি)</string>
+    <string name="card_add_photo">ছবি যোগ করুন</string>
+    <string name="card_delete_confirm_title">কার্ড মুছে ফেলবেন?</string>
+    <string name="card_delete_confirm_body">এই কার্ড এবং এর ছবিগুলো স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="cd_share">শেয়ার করুন</string>
+    <string name="cd_delete">মুছে ফেলুন</string>
+    <string name="cd_remove_photo">ছবি সরান</string>
+    <string name="cd_edit">সম্পাদনা করুন</string>
+
+    <!-- Settings -->
+    <string name="settings_profiles_title">আঞ্চলিক একক প্রোফাইল</string>
+    <string name="settings_profiles_warning">এলাকাভেদে মান আলাদা হয়। নিজের এলাকার মান দিয়ে বদলে নিন।</string>
+    <string name="settings_new_profile">নতুন প্রোফাইল</string>
+    <string name="settings_edit_profile">প্রোফাইল সম্পাদনা</string>
+    <string name="settings_profile_name_label">প্রোফাইলের নাম</string>
+    <string name="settings_profile_name_error">প্রোফাইলের নাম লিখুন</string>
+    <string name="settings_profile_bigha_hint">পরামর্শ: সাধারণত ১ বিঘা = ২০ কাঠা হয়</string>
+    <string name="settings_profile_delete_title">প্রোফাইল মুছে ফেলবেন?</string>
+    <string name="settings_profile_delete_body">এই কাস্টম প্রোফাইলটি স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="settings_digits_title">সংখ্যার ধরন</string>
+    <string name="settings_digits_bangla">বাংলা (১২৩)</string>
+    <string name="settings_digits_english">English (123)</string>
+    <string name="settings_theme_title">থিম</string>
+    <string name="settings_theme_system">সিস্টেম</string>
+    <string name="settings_theme_light">লাইট</string>
+    <string name="settings_theme_dark">ডার্ক</string>
+    <string name="settings_default_area_unit_title">কার্ডের ডিফল্ট একক</string>
+    <string name="settings_history_title">হিসাবের ইতিহাস</string>
+    <string name="settings_clear_history">ইতিহাস মুছুন</string>
+    <string name="settings_clear_history_confirm_title">সব ইতিহাস মুছে ফেলবেন?</string>
+    <string name="settings_clear_history_confirm_body">সেভ করা সব পুরনো হিসাব স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="settings_history_cleared">ইতিহাস মুছে ফেলা হয়েছে</string>
+    <string name="settings_about_title">অ্যাপ সম্পর্কে</string>
+    <string name="settings_about_version">সংস্করণ: %1$s</string>
+    <string name="settings_about_offline">সম্পূর্ণ অফলাইন — কোনো তথ্য বাইরে যায় না।</string>
+
+    <!-- Report / Share -->
+    <string name="report_sheet_title">রিপোর্ট শেয়ার করুন</string>
+    <string name="report_option_text">টেক্সট</string>
+    <string name="report_option_text_sub">মেসেজ বা হোয়াটসঅ্যাপে পাঠান</string>
+    <string name="report_option_image">ছবি (PNG)</string>
+    <string name="report_option_image_sub">সুন্দর কার্ড ছবি হিসেবে শেয়ার করুন</string>
+    <string name="report_option_pdf">PDF নথি</string>
+    <string name="report_option_pdf_sub">প্রিন্ট বা সংরক্ষণের জন্য A4 PDF</string>
+    <string name="report_badge_text">TXT</string>
+    <string name="report_badge_image">PNG</string>
+    <string name="report_badge_pdf">PDF</string>
+    <string name="report_chooser_title">শেয়ার করুন</string>
+</resources>
