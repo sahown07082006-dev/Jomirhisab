@@ -87,6 +87,7 @@ fun ScaleScreen(
         .firstOrNull { it.id == selectedLengthUnitId }?.labelBn.orEmpty()
     val selectedAreaUnitLabel = mapAreaUnitDefs
         .firstOrNull { it.id == state.mapAreaUnitId }?.labelBn.orEmpty()
+    val sqftUnitLabel = stringResource(R.string.unit_sqft_label)
     var showShareSheet by remember { mutableStateOf(false) }
 
     Scaffold(
@@ -375,7 +376,7 @@ fun ScaleScreen(
                         onClick = {
                             if (state.canSave) {
                                 val summary = if (state.formattedRealSqft != NumberFormat.EM_DASH) {
-                                    "${state.formattedRealSqft} ${stringResource(R.string.unit_sqft_label)}"
+                                    "${state.formattedRealSqft} $sqftUnitLabel"
                                 } else {
                                     state.lengthResults.firstOrNull()?.let {
                                         "${it.formattedValue} ${it.labelBn}"
