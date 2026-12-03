@@ -68,7 +68,7 @@ fun ResultCard(
                     overflow = TextOverflow.Ellipsis
                 )
                 Row(
-                    verticalAlignment = Alignment.Baseline,
+                    verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
                     Text(
